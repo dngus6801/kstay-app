@@ -1,4 +1,4 @@
 <!DOCTYPE html><meta charset="utf-8"><script>
 (async()=>{const n=['1_01_home.png','2_02_pay.png','3_03_help.png','4_04_doctor.png','5_00_lang.png'];
-const t=window.parent!==window?window.parent:window.opener; for(const f of n){const b=await (await fetch('shots/'+f)).arrayBuffer(); t.postMessage({name:f,buf:b},'https://appstoreconnect.apple.com',[b]);}})();
+const t=window.parent!==window?window.parent:window.opener; for(const f of n){const b=await (await fetch('shots/'+f+'?v='+Date.now(),{cache:'no-store'})).arrayBuffer(); t.postMessage({name:f,buf:b},'https://appstoreconnect.apple.com',[b]);}})();
 </script>
