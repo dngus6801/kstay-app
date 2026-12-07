@@ -1,0 +1,4 @@
+<!DOCTYPE html><meta charset="utf-8"><script>
+(async()=>{const q=new URLSearchParams(location.search);const n=(q.get('f')||'').split(',');const o='https://play.google.com';
+const t=window.parent; for(const f of n){const b=await (await fetch('shots/'+f+'?v='+Date.now(),{cache:'no-store'})).arrayBuffer(); t.postMessage({name:f,buf:b},o,[b]);}})();
+</script>
