@@ -1,0 +1,68 @@
+{
+  "v": 1,
+  "updated": "2026-12-31",
+  "patches": [
+    {
+      "why": "하이코리아 공지 2048 (12/24): 외국인등록 전이면 방문 예약 중단. 다시 열리면 이 칸을 지워요.",
+      "from": "1.1.2",
+      "until": "2027-01-31",
+      "set": {
+        "visaUi.tasks.registerSummary": {
+          "ko": "입국한 날부터 90일 안에 해야 해요. 지금은 하이코리아 방문 예약이 막혀 있으니, 예약 없이 출입국사무소에 가서 신청하세요. 작은 사무소는 가기 전에 전화해 보세요.",
+          "en": "You must do this within 90 days of entering Korea. HiKorea visit booking is closed for now, so go to the immigration office without a booking. Call first if it is a small office.",
+          "vi": "Phải làm trong vòng 90 ngày kể từ ngày nhập cảnh. Hiện HiKorea tạm ngừng đặt lịch hẹn, nên hãy đến thẳng Cục Xuất nhập cảnh, không cần đặt lịch. Nếu là văn phòng nhỏ, hãy gọi điện trước.",
+          "zh": "要在入境之日起90天内办理。现在HiKorea暂停到访预约，请不用预约，直接去出入境办事处申请。小的办事处请先打电话问一下。",
+          "uz": "Koreyaga kirgan kundan boshlab 90 kun ichida qilish shart. Hozir HiKorea saytida navbat olish toʻxtatilgan, shuning uchun navbat olmasdan toʻgʻri immigratsiya idorasiga boring. Kichik idora boʻlsa, avval telefon qiling.",
+          "my": "ကိုရီးယား ဝင်တဲ့နေ့ကနေ 90 ရက်အတွင်း လုပ်ရပါမယ်။ အခု HiKorea မှာ ရက်ချိန်းယူလို့ မရလို့ ရက်ချိန်း မယူဘဲ လူဝင်မှုကြီးကြပ်ရေးရုံးကို တိုက်ရိုက် သွားလျှောက်ပါ။ ရုံးသေးရင် မသွားခင် ဖုန်းဆက်ကြည့်ပါ။",
+          "id": "Harus dilakukan dalam 90 hari sejak masuk Korea. Sekarang janji kunjungan di HiKorea sedang ditutup, jadi datang langsung ke kantor imigrasi tanpa janji. Kalau kantornya kecil, telepon dulu.",
+          "th": "ต้องทำภายใน 90 วันนับจากวันที่เข้าเกาหลี ตอนนี้ HiKorea ปิดจองคิวชั่วคราว ให้ไปยื่นที่สำนักงาน ตม. ได้เลยโดยไม่ต้องจอง ถ้าเป็นสำนักงานเล็ก ให้โทรถามก่อนไป",
+          "km": "ត្រូវធ្វើក្នុងរយៈពេល 90 ថ្ងៃ គិតពីថ្ងៃចូលកូរ៉េ។ ឥឡូវនេះ HiKorea ផ្អាកការកក់ពេល ដូច្នេះសូមទៅដាក់ពាក្យនៅការិយាល័យអន្តោប្រវេសន៍ដោយផ្ទាល់ ដោយមិនបាច់កក់ពេល។ បើជាការិយាល័យតូច សូមទូរស័ព្ទសួរមុនពេលទៅ។",
+          "si": "කොරියාවට ආපු දින සිට දින 90ක් ඇතුළත කළ යුතුයි. දැනට HiKorea එකේ වෙලාවක් වෙන්කරගන්න බැහැ. ඒ නිසා වෙන්කිරීමක් නැතුව කෙලින්ම ඉමිග්‍රේෂන් කාර්යාලයට ගිහින් අයදුම් කරන්න. කුඩා කාර්යාලයක් නම් යන්න කලින් දුරකථනයෙන් අහන්න."
+        }
+      }
+    }
+  ],
+  "notice": {
+    "id": "hikorea-2026-12",
+    "until": "2027-01-31",
+    "title": {
+      "ko": "하이코리아 방문 예약이 달라졌어요",
+      "en": "HiKorea visit booking has changed",
+      "vi": "Cách đặt lịch hẹn trên HiKorea đã thay đổi",
+      "zh": "HiKorea到访预约有变化",
+      "uz": "HiKorea saytida navbat olish tartibi oʻzgardi",
+      "my": "HiKorea ရက်ချိန်းယူတာ ပြောင်းသွားပါပြီ",
+      "id": "Cara buat janji di HiKorea berubah",
+      "th": "การจองคิว HiKorea เปลี่ยนแล้ว",
+      "km": "ការកក់ពេលនៅ HiKorea បានផ្លាស់ប្ដូរ",
+      "si": "HiKorea වෙන්කිරීම් ක්‍රමය වෙනස් වුණා"
+    },
+    "text": {
+      "ko": "• 외국인등록 전: 지금은 예약이 안 돼요. 예약 없이 출입국사무소로 바로 가세요. 작은 사무소는 가기 전에 전화해 보세요.\n• 등록한 뒤: 하이코리아에 회원가입해야 예약할 수 있어요. 전에 해 둔 예약은 그대로 쓸 수 있어요.\n• 12월에 하이코리아에서 개인정보가 새어 나갔어요. 모르는 문자·메일의 링크는 누르지 말고, 비밀번호나 계좌 정보를 알려 주지 마세요.",
+      "en": "• Not registered yet: you cannot book right now. Go straight to the immigration office without a booking. Call first if it is a small office.\n• Already registered: sign up as a HiKorea member to book. Bookings you made before are still valid.\n• Personal data leaked from HiKorea in December. Do not open links in texts or emails you do not know, and never share your password or bank details.",
+      "vi": "• Chưa đăng ký người nước ngoài: hiện không đặt lịch được. Hãy đến thẳng Cục Xuất nhập cảnh, không cần đặt lịch. Nếu là văn phòng nhỏ, hãy gọi điện trước.\n• Đã đăng ký: phải là thành viên HiKorea mới đặt lịch được. Lịch đã đặt trước đây vẫn dùng được.\n• Tháng 12, thông tin cá nhân trên HiKorea đã bị lộ. Đừng bấm vào đường link trong tin nhắn, email lạ và đừng cho ai biết mật khẩu hay thông tin tài khoản ngân hàng.",
+      "zh": "• 还没办外国人登录：现在不能预约。请不用预约，直接去出入境办事处。小的办事处请先打电话。\n• 已经登录：要注册HiKorea会员才能预约。之前约好的仍然有效。\n• 12月HiKorea发生了个人信息泄露。不要点陌生短信、邮件里的链接，也不要把密码或账户信息告诉别人。",
+      "uz": "• Hali ID karta olmagan boʻlsangiz: hozir navbat olib boʻlmaydi. Navbat olmasdan toʻgʻri immigratsiya idorasiga boring. Kichik idora boʻlsa, avval telefon qiling.\n• ID kartangiz boʻlsa: navbat olish uchun HiKorea saytida roʻyxatdan oʻtish kerak. Oldin olingan navbatlar amal qiladi.\n• Dekabrda HiKorea saytidan shaxsiy maʼlumotlar sizib chiqdi. Notanish SMS va xatlardagi havolalarni ochmang, parol yoki bank maʼlumotlaringizni hech kimga bermang.",
+      "my": "• မှတ်ပုံတင် (ARC) မလုပ်ရသေးရင်: အခု ရက်ချိန်းယူလို့ မရပါဘူး။ ရက်ချိန်း မယူဘဲ လူဝင်မှုကြီးကြပ်ရေးရုံးကို တိုက်ရိုက်သွားပါ။ ရုံးသေးရင် မသွားခင် ဖုန်းဆက်ကြည့်ပါ။\n• မှတ်ပုံတင် (ARC) ရှိပြီးရင်: HiKorea မှာ အကောင့်ဖွင့်မှ ရက်ချိန်းယူလို့ ရပါတယ်။ အရင်ယူထားတဲ့ ရက်ချိန်းက ဆက်သုံးလို့ ရပါတယ်။\n• ဒီဇင်ဘာမှာ HiKorea က ကိုယ်ရေးအချက်အလက်တွေ ပေါက်ကြားခဲ့ပါတယ်။ မသိတဲ့ မက်ဆေ့ချ်၊ အီးမေးလ်ထဲက လင့်ခ်တွေကို မနှိပ်ပါနဲ့။ စကားဝှက်၊ ဘဏ်စာရင်း အချက်အလက်ကို ဘယ်သူ့ကိုမှ မပေးပါနဲ့။",
+      "id": "• Belum registrasi orang asing: sekarang tidak bisa buat janji. Datang langsung ke kantor imigrasi tanpa janji. Kalau kantornya kecil, telepon dulu.\n• Sudah registrasi: harus jadi anggota HiKorea dulu untuk buat janji. Janji yang sudah dibuat tetap berlaku.\n• Bulan Desember data pribadi di HiKorea bocor. Jangan buka tautan di SMS atau email yang tidak kamu kenal, dan jangan beri tahu kata sandi atau data rekeningmu.",
+      "th": "• ยังไม่ได้ลงทะเบียนคนต่างด้าว: ตอนนี้จองคิวไม่ได้ ให้ไปที่สำนักงาน ตม. ได้เลยโดยไม่ต้องจอง ถ้าเป็นสำนักงานเล็ก ให้โทรถามก่อนไป\n• ลงทะเบียนแล้ว: ต้องสมัครสมาชิก HiKorea ก่อนถึงจะจองได้ คิวที่จองไว้แล้วยังใช้ได้\n• เดือนธันวาคมมีข้อมูลส่วนตัวรั่วไหลจาก HiKorea อย่ากดลิงก์ในข้อความหรืออีเมลที่ไม่รู้จัก และอย่าบอกรหัสผ่านหรือข้อมูลบัญชีธนาคารกับใคร",
+      "km": "• មិនទាន់ចុះបញ្ជីជនបរទេស (ARC)៖ ឥឡូវនេះកក់ពេលមិនបានទេ។ សូមទៅការិយាល័យអន្តោប្រវេសន៍ដោយផ្ទាល់ ដោយមិនបាច់កក់ពេល។ បើជាការិយាល័យតូច សូមទូរស័ព្ទសួរមុនពេលទៅ។\n• ចុះបញ្ជីរួចហើយ៖ ត្រូវចុះឈ្មោះជាសមាជិក HiKorea សិន ទើបកក់ពេលបាន។ ការកក់ដែលធ្វើរួចហើយ នៅតែប្រើបាន។\n• នៅខែធ្នូ ព័ត៌មានផ្ទាល់ខ្លួននៅ HiKorea បានលេចធ្លាយ។ កុំចុចតំណក្នុងសារ ឬអ៊ីមែលដែលមិនស្គាល់ ហើយកុំប្រាប់លេខសម្ងាត់ ឬព័ត៌មានគណនីធនាគារដល់អ្នកណា។",
+      "si": "• තවම ARC ලියාපදිංචි වෙලා නැත්නම්: දැනට වෙලාවක් වෙන්කරගන්න බැහැ. වෙන්කිරීමක් නැතුව කෙලින්ම ඉමිග්‍රේෂන් කාර්යාලයට යන්න. කුඩා කාර්යාලයක් නම් යන්න කලින් දුරකථනයෙන් අහන්න.\n• ලියාපදිංචි වෙලා නම්: වෙන්කරගන්න HiKorea එකේ සාමාජික වෙන්න ඕනේ. කලින් කරපු වෙන්කිරීම් තවමත් වලංගුයි.\n• දෙසැම්බර් මාසේ HiKorea එකෙන් පුද්ගලික තොරතුරු පිටවෙලා තියෙනවා. නාඳුනන SMS හෝ ඊමේල් වල සබැඳි ඔබන්න එපා. මුරපදය හෝ බැංකු ගිණුම් තොරතුරු කාටවත් දෙන්න එපා."
+    },
+    "link": {
+      "label": {
+        "ko": "하이코리아 공지 보기",
+        "en": "See the HiKorea notice (in Korean)",
+        "vi": "Xem thông báo của HiKorea (tiếng Hàn)",
+        "zh": "查看HiKorea公告（韩语）",
+        "uz": "HiKorea eʼlonini koʻrish (koreys tilida)",
+        "my": "HiKorea ကြေညာချက် ကြည့်ရန် (ကိုရီးယားဘာသာ)",
+        "id": "Lihat pengumuman HiKorea (bahasa Korea)",
+        "th": "ดูประกาศของ HiKorea (ภาษาเกาหลี)",
+        "km": "មើលសេចក្ដីជូនដំណឹង HiKorea (ភាសាកូរ៉េ)",
+        "si": "HiKorea දැනුම්දීම බලන්න (කොරියානු භාෂාවෙන්)"
+      },
+      "url": "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=2048&page=1"
+    }
+  }
+}
